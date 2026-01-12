@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<h2>File Details</h2>
+
+<table>
+    <tr>
+        <th>Name:</th>
+        <td><%= file.name %></td>
+    </tr>
+    <tr>
+        <th>Size:</th>
+        <td><%= file.size %> bytes</td>
+    </tr>
+    <tr>
+        <th>Uploaded:</th>
+        <td><%= file.createdAt.toLocaleString() %></td>
+    </tr>
+</table>
+
+<br>
+<a href="/files/<%= file.id %>/download">
+    <button>Download</button>
+</a>
+
+<br><br>
+<a href="javascript:history.back()">Back</a>
+
+<%- include('partials/footer') %>
